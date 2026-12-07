@@ -2,7 +2,6 @@ import { desc } from "drizzle-orm";
 import { getDb } from "@/db";
 import { tasks } from "@/db/schema";
 import { TaskBoard, type SerializedTask } from "@/components/TaskBoard";
-import Navbar from "@/components/Navbar/Navbar";
 
 export const dynamic = "force-dynamic";
 
