@@ -28,7 +28,6 @@ export default async function HomePage() {
 
   return (
     <div>
-      <Navbar />
       <main className="container">
         <header className="header">
           <h1>ECAM CI/CD Demo — TaskBoard</h1>
